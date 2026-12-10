@@ -1,20 +1,20 @@
 {
-  "name": "easydev",
-  "package": "easydev",
-  "version": "1.0.0",
-  "title": "مكتبة easydev للغة APL",
-  "description": "مكتبة easydev للغة APL. كلمات عربية للغة APL تلف حزمة easydev.",
-  "entry": "easydev_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "easydev"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "easydev"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-easydev"
+ "name": "easydev",
+ "package": "easydev",
+ "version": "1.0.0",
+ "title": "مكتبة easydev للغة APL",
+ "description": "أدوات مساعدة لتطوير حزم بايثون بأسماء عربية: محلل الإعدادات الديناميكي وقراءته.",
+ "entry": "easydev_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "easydev"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "easydev"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-easydev"
 }
